@@ -1,0 +1,36 @@
+{
+    "name": "Andhika Arif Pramudita - Fresh Graduate Electrical Engineering at Semarang State Polytechnic",
+    "description": "I am an Electrical Engineering graduate from Politeknik Negeri Semarang with hands-on experience in engineering through Internship and academic projects. Skilled in PLC, microcontroller systems, and basic electrical troubleshooting. Able to work both Independently and In a team, with good communication skills and a strong willingness to learn and grow in the engineering field..",
+    "profileImage": "images/profile.jpg",
+    "email": "andhikaarifp@gmail.com",
+    "phone": "+62 (81) 215-734165",
+    "socialMedia": "[https://www.instagram.com/andhikaarifp_?igsh=YmVyZTQyeDl3ZmJy"
+        {
+            "platform": "LinkedIn",
+            "url": "https://linkedin.com/in/aminuddin-rizal128"
+        },
+        {
+            "platform": "GitHub",
+            "url": "https://github.com/rizalhalim9"
+        },
+        {
+            "platform": "Twitter",
+            "url": "https://twitter.com/redpandalin"
+        },
+    "cv": {
+			"text": "Download CV",
+			"file": "docs/cv.pdf",
+			"icon": "fas fa-file-pdf"
+	},
+    "skills": [
+        {"name": "Biomedical Engineering", "icon": "fas fa-heart-pulse", "level": 90},
+        {"name": "Front-end IC Design", "icon": "fas fa-microchip", "level": 70},
+        {"name": "Internet of Things", "icon": "fas fa-wifi", "level": 90},
+        {"name": "Hardware Design", "icon": "fas fa-desktop", "level": 90},
+	{"name": "Hardware Programming", "icon": "fas fa-c", "level": 90},
+        {"name": "Web Programming", "icon": "fab fa-js", "level": 85},
+	{"name": "Project Management", "icon": "fas fa-list-check", "level": 95},
+	{"name": "Academic Writing", "icon": "fas fa-pen", "level": 90},
+	{"name": "Foreign Languages", "icon": "fas fa-language", "level": 85}
+    ]
+}
